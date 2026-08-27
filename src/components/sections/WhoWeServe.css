@@ -1,0 +1,96 @@
+.who-we-serve {
+  background: var(--color-surface-subtle);
+}
+
+.who-we-serve__grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, var(--card-column-min)), 1fr)
+  );
+  gap: var(--space-5);
+  margin: var(--space-10) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.audience-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-4);
+  min-height: 100%;
+  padding: var(--space-6);
+  border: var(--border-thin) solid var(--color-border-soft);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--duration-base) var(--ease-emphasized),
+    border-color var(--duration-base) var(--ease-standard),
+    box-shadow var(--duration-base) var(--ease-standard);
+}
+
+.audience-card:hover {
+  border-color: color-mix(
+    in srgb,
+    var(--color-brand-green) 40%,
+    var(--color-border-soft)
+  );
+  box-shadow: var(--shadow-md);
+  transform: translateY(calc(var(--space-1) * -1));
+}
+
+.audience-card__icon {
+  display: grid;
+  width: var(--control-size-xl);
+  height: var(--control-size-xl);
+  place-items: center;
+  border-radius: var(--radius-lg);
+  background: var(--color-brand-navy);
+  color: var(--color-white);
+}
+
+.audience-card h3 {
+  margin: 0;
+  color: var(--color-brand-navy);
+  font-size: var(--heading-h4);
+}
+
+.audience-card p {
+  margin: var(--space-3) 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  line-height: var(--line-height-relaxed);
+}
+
+.who-we-serve__note {
+  display: flex;
+  max-width: var(--content-measure-lg);
+  align-items: flex-start;
+  gap: var(--space-4);
+  margin: var(--space-8) auto 0;
+  padding: var(--space-5) var(--space-6);
+  border: var(--border-thin) solid var(--color-border-soft);
+  border-radius: var(--radius-xl);
+  background: var(--color-gold-soft);
+}
+
+.who-we-serve__note > span {
+  width: var(--space-2);
+  height: var(--space-2);
+  flex: 0 0 auto;
+  margin-top: var(--space-2);
+  border-radius: var(--radius-circle);
+  background: var(--color-brand-gold);
+  box-shadow:
+    var(--space-4) 0 0 var(--color-brand-gold),
+    var(--space-8) 0 0 var(--color-brand-gold);
+}
+
+.who-we-serve__note p {
+  margin: 0 0 0 var(--space-8);
+  color: var(--color-brand-navy);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-relaxed);
+}

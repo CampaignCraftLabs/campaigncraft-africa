@@ -1,0 +1,10 @@
+.legal-page {
+  min-width: 0;
+  background: var(--color-surface-subtle);
+}
+
+@media print {
+  .legal-page {
+    background: var(--color-white);
+  }
+}

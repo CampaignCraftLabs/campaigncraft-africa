@@ -1,0 +1,91 @@
+.related-services {
+  position: relative;
+  isolation: isolate;
+  background: var(--color-brand-navy);
+}
+
+.related-services::before {
+  position: absolute;
+  z-index: -1;
+  top: calc(var(--decor-circle-size) * -0.54);
+  right: calc(var(--decor-circle-size) * -0.32);
+  width: var(--decor-circle-size);
+  height: var(--decor-circle-size);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-brand-gold) 26%, transparent);
+  border-radius: var(--radius-circle);
+  content: "";
+}
+
+.related-services__grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, var(--card-column-min)), 1fr)
+  );
+  gap: var(--space-5);
+  margin: var(--space-10) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.related-services__grid > li,
+.related-services__grid > li > div,
+.related-services__grid a {
+  min-width: 0;
+  height: 100%;
+}
+
+.related-services__grid a {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-6);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 15%, transparent);
+  border-radius: var(--radius-xl);
+  background: color-mix(in srgb, var(--color-white) 6%, transparent);
+  color: var(--color-white);
+  transition:
+    transform var(--duration-base) var(--ease-emphasized),
+    border-color var(--duration-base) var(--ease-standard),
+    background-color var(--duration-base) var(--ease-standard);
+}
+
+.related-services__grid a:hover {
+  border-color: color-mix(in srgb, var(--color-brand-gold) 70%, transparent);
+  background: color-mix(in srgb, var(--color-white) 9%, transparent);
+  transform: translateY(calc(var(--space-1) * -1));
+}
+
+.related-services__icon {
+  display: grid;
+  width: var(--control-size-xl);
+  height: var(--control-size-xl);
+  place-items: center;
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, var(--color-white) 8%, transparent);
+  color: var(--color-brand-gold);
+}
+
+.related-services h2 {
+  margin: var(--space-5) 0 0;
+  color: var(--color-white);
+  font-size: var(--heading-h4);
+}
+
+.related-services p {
+  margin: var(--space-3) 0 var(--space-7);
+  color: color-mix(in srgb, var(--color-white) 70%, transparent);
+  font-size: var(--text-sm);
+  line-height: var(--line-height-relaxed);
+}
+
+.related-services__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: auto;
+  color: var(--color-white);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-bold);
+}

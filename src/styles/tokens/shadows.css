@@ -1,0 +1,8 @@
+:root {
+  --shadow-xs: 0 0.125rem 0.5rem rgb(16 42 67 / 0.045);
+  --shadow-sm: 0 0.25rem 0.75rem rgb(16 42 67 / 0.06);
+  --shadow-md: 0 0.75rem 2rem rgb(16 42 67 / 0.08);
+  --shadow-lg: 0 1.25rem 3rem rgb(16 42 67 / 0.12);
+  --shadow-xl: 0 2rem 5rem rgb(16 42 67 / 0.15);
+  --shadow-focus: 0 0 0 0.25rem color-mix(in srgb, var(--color-focus) 28%, transparent);
+}

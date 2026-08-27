@@ -1,0 +1,102 @@
+.service-process {
+  background: var(--color-surface);
+}
+
+.service-process__header {
+  display: grid;
+  gap: var(--space-7);
+  align-items: end;
+}
+
+.service-process__action {
+  display: flex;
+}
+
+.service-process__timeline {
+  display: grid;
+  gap: var(--space-4);
+  margin: var(--space-10) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.service-process__timeline > li > div {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-4);
+  min-height: 100%;
+  padding: var(--space-5);
+  border: var(--border-thin) solid var(--color-border-soft);
+  border-radius: var(--radius-xl);
+  background: var(--color-cloud-white);
+}
+
+.service-process__letter {
+  display: grid;
+  width: var(--control-size-xl);
+  height: var(--control-size-xl);
+  place-items: center;
+  border-radius: var(--radius-circle);
+  background: var(--color-brand-navy);
+  color: var(--color-brand-gold);
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-extrabold);
+}
+
+.service-process__timeline h2 {
+  margin: 0;
+  color: var(--color-brand-navy);
+  font-size: var(--text-lg);
+}
+
+.service-process__timeline p {
+  margin: var(--space-2) 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  line-height: var(--line-height-relaxed);
+}
+
+.service-process__standard {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-5);
+  margin-top: var(--space-8);
+  padding: var(--space-6);
+  border-left: var(--border-accent) solid var(--color-brand-gold);
+  background: var(--color-gold-soft);
+}
+
+.service-process__standard > svg {
+  color: var(--color-brand-navy);
+}
+
+.service-process__standard h2 {
+  margin: 0;
+  color: var(--color-brand-navy);
+  font-size: var(--heading-h4);
+}
+
+.service-process__standard p {
+  max-width: var(--content-measure-lg);
+  margin: var(--space-2) 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+@media (min-width: 48rem) {
+  .service-process__header {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .service-process__action {
+    justify-content: flex-end;
+  }
+
+  .service-process__timeline {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .service-process__timeline > li > div {
+    grid-template-columns: 1fr;
+  }
+}

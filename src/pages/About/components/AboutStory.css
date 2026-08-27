@@ -1,0 +1,91 @@
+.about-story {
+  background: var(--color-surface);
+}
+
+.about-story__layout {
+  display: grid;
+  gap: var(--space-8);
+}
+
+.about-story__narrative {
+  align-self: end;
+}
+
+.about-story__narrative > p {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-lg);
+  line-height: var(--line-height-relaxed);
+}
+
+.about-story__narrative > p + p {
+  margin-top: var(--space-5);
+}
+
+.about-story__narrative blockquote {
+  margin: var(--space-8) 0 0;
+  padding: var(--space-6);
+  border-left: var(--space-1) solid var(--color-brand-gold);
+  border-radius: 0 var(--radius-xl) var(--radius-xl) 0;
+  background: var(--color-gold-soft);
+  color: var(--color-brand-navy);
+  font-family: var(--font-heading);
+  font-size: var(--heading-h4);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-heading);
+}
+
+.about-story__capabilities {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-10);
+}
+
+.about-story__capability {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-4);
+  align-items: center;
+  padding: var(--space-5);
+  border: var(--border-thin) solid var(--color-border-soft);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface-subtle);
+}
+
+.about-story__capability > span {
+  display: grid;
+  width: var(--control-size-xl);
+  height: var(--control-size-xl);
+  place-items: center;
+  border-radius: var(--radius-lg);
+  background: var(--color-brand-navy);
+  color: var(--color-white);
+}
+
+.about-story__capability p {
+  margin: 0;
+  color: var(--color-brand-navy);
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-heading);
+}
+
+@media (min-width: 44rem) {
+  .about-story__capabilities {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .about-story__layout {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: var(--space-11);
+    align-items: start;
+  }
+
+  .about-story__heading {
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-7));
+  }
+}

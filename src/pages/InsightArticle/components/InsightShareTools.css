@@ -1,0 +1,38 @@
+.insight-share-tools {
+  padding-top: var(--space-5);
+  border-top: var(--border-thin) solid var(--color-border-soft);
+}
+
+.insight-share-tools > p {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.insight-share-tools > div {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.insight-share-tools button {
+  display: inline-flex;
+  min-height: var(--control-size-md);
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-thin) solid var(--color-border-soft);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-brand-navy);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-bold);
+}
+
+.insight-share-tools button:hover {
+  border-color: var(--color-brand-gold);
+  background: var(--color-gold-soft);
+}

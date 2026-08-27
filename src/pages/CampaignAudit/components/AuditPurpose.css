@@ -1,0 +1,91 @@
+.audit-purpose {
+  background: var(--color-surface);
+}
+
+.audit-purpose__grid {
+  display: grid;
+  gap: var(--space-10);
+}
+
+.audit-purpose__content {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.audit-purpose__statement {
+  padding: var(--space-7);
+  border: var(--border-thin) solid var(--color-border-soft);
+  border-left: var(--space-2) solid var(--color-brand-gold);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface-subtle);
+}
+
+.audit-purpose__statement-label {
+  margin: 0;
+  color: var(--color-brand-green-text);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.audit-purpose__statement blockquote {
+  margin: var(--space-4) 0 0;
+  color: var(--color-brand-navy);
+  font-family: var(--font-heading);
+  font-size: var(--heading-h4);
+  font-weight: var(--font-weight-extrabold);
+  line-height: var(--line-height-heading);
+}
+
+.audit-purpose__statement > p:last-child {
+  margin: var(--space-4) 0 0;
+  color: var(--color-text-muted);
+}
+
+.audit-purpose__pillars {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.audit-purpose__pillar {
+  padding: var(--space-6);
+  border: var(--border-thin) solid var(--color-border-soft);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-xs);
+}
+
+.audit-purpose__pillar-icon {
+  display: grid;
+  width: var(--audit-purpose-icon-size);
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: var(--radius-lg);
+  background: var(--color-green-soft);
+  color: var(--color-brand-green-text);
+}
+
+.audit-purpose__pillar h3 {
+  margin: var(--space-5) 0 0;
+  color: var(--color-brand-navy);
+  font-size: var(--heading-h4);
+}
+
+.audit-purpose__pillar p {
+  margin: var(--space-3) 0 0;
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 48rem) {
+  .audit-purpose__pillars {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .audit-purpose__grid {
+    grid-template-columns: minmax(18rem, 0.78fr) minmax(0, 1.22fr);
+    align-items: start;
+  }
+}

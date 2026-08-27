@@ -1,0 +1,120 @@
+.contact-privacy {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--color-brand-navy);
+  color: var(--color-white);
+}
+
+.contact-privacy__grid {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-10);
+}
+
+.contact-privacy__card {
+  position: relative;
+  z-index: 1;
+  padding: var(--space-6);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 14%, transparent);
+  border-radius: var(--radius-xl);
+  background: color-mix(in srgb, var(--color-white) 6%, transparent);
+}
+
+.contact-privacy__card > span {
+  display: grid;
+  width: var(--contact-privacy-icon-size);
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: var(--radius-circle);
+  background: color-mix(in srgb, var(--color-brand-green) 18%, transparent);
+  color: color-mix(in srgb, var(--color-brand-green) 82%, var(--color-white));
+}
+
+.contact-privacy__card h3 {
+  margin: var(--space-5) 0 0;
+  font-size: var(--heading-h4);
+}
+
+.contact-privacy__card p {
+  margin: var(--space-3) 0 0;
+  color: color-mix(in srgb, var(--color-white) 68%, transparent);
+  font-size: var(--text-sm);
+}
+
+.contact-privacy__warning {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+  margin-top: var(--space-8);
+  padding: var(--space-6);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-brand-gold) 42%, transparent);
+  border-radius: var(--radius-2xl);
+  background: color-mix(in srgb, var(--color-brand-gold) 10%, transparent);
+}
+
+.contact-privacy__warning .eyebrow {
+  margin: 0;
+  color: color-mix(in srgb, var(--color-brand-gold) 88%, var(--color-white));
+}
+
+.contact-privacy__warning h3 {
+  margin: var(--space-3) 0 0;
+  font-size: var(--heading-h3);
+}
+
+.contact-privacy__warning p:last-child {
+  max-width: var(--content-measure-lg);
+  margin: var(--space-4) 0 0;
+  color: color-mix(in srgb, var(--color-white) 72%, transparent);
+}
+
+.contact-privacy__warning a {
+  display: inline-flex;
+  min-height: var(--control-size-xl);
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 28%, transparent);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--color-white) 8%, transparent);
+  color: var(--color-white);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+.contact-privacy__warning a:hover {
+  border-color: var(--color-brand-gold);
+  color: var(--color-brand-gold);
+}
+
+.contact-privacy__orb {
+  position: absolute;
+  z-index: -1;
+  right: calc(var(--contact-privacy-orb-size) * -0.45);
+  bottom: calc(var(--contact-privacy-orb-size) * -0.55);
+  width: var(--contact-privacy-orb-size);
+  aspect-ratio: 1;
+  border-radius: var(--radius-circle);
+  background: var(--color-brand-green);
+  opacity: 0.1;
+}
+
+@media (min-width: 48rem) {
+  .contact-privacy__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .contact-privacy__warning {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: var(--space-8);
+  }
+}

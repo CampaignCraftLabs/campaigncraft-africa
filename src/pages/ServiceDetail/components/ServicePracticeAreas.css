@@ -1,0 +1,97 @@
+.service-practices {
+  position: relative;
+  isolation: isolate;
+  background: var(--color-brand-navy);
+  color: var(--color-white);
+}
+
+.service-practices::after {
+  position: absolute;
+  z-index: -1;
+  right: calc(var(--decor-circle-size) * -0.36);
+  bottom: calc(var(--decor-circle-size) * -0.52);
+  width: var(--decor-circle-size);
+  height: var(--decor-circle-size);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-brand-gold) 28%, transparent);
+  border-radius: var(--radius-circle);
+  content: "";
+}
+
+.service-practices__stack {
+  display: grid;
+  gap: var(--space-6);
+  margin-top: var(--space-10);
+}
+
+.service-practice-card {
+  scroll-margin-top: calc(var(--header-height) + var(--space-6));
+  padding: var(--space-7);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 16%, transparent);
+  border-radius: var(--radius-2xl);
+  background: color-mix(in srgb, var(--color-white) 6%, transparent);
+}
+
+.service-practice-card__heading {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.service-practice-card__heading > span {
+  display: grid;
+  width: var(--control-size-xl);
+  height: var(--control-size-xl);
+  place-items: center;
+  border-radius: var(--radius-circle);
+  background: var(--color-brand-gold);
+  color: var(--color-brand-navy);
+  font-family: var(--font-heading);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-extrabold);
+}
+
+.service-practice-card h2 {
+  margin: 0;
+  color: var(--color-white);
+  font-size: var(--heading-h3);
+}
+
+.service-practice-card__heading p {
+  max-width: var(--content-measure);
+  margin: var(--space-3) 0 0;
+  color: color-mix(in srgb, var(--color-white) 70%, transparent);
+  font-size: var(--text-sm);
+}
+
+.service-practice-card ul {
+  display: grid;
+  gap: var(--space-3);
+  margin: var(--space-7) 0 0;
+  padding: var(--space-6) 0 0;
+  border-top: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 14%, transparent);
+  list-style: none;
+}
+
+.service-practice-card li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-3);
+  color: color-mix(in srgb, var(--color-white) 82%, transparent);
+  font-size: var(--text-sm);
+}
+
+.service-practice-card li svg {
+  margin-top: var(--space-1);
+  color: var(--color-brand-green);
+}
+
+@media (min-width: 48rem) {
+  .service-practice-card ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-8);
+  }
+}

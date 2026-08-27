@@ -1,0 +1,24 @@
+:root {
+  --color-brand-navy: #102a43;
+  --color-brand-gold: #c69214;
+  --color-brand-green: #0e9f6e;
+  --color-brand-green-text: #0b6b4b;
+  --color-cloud-white: #f8fafc;
+  --color-professional-slate: #52606d;
+  --color-deep-ink: #17202a;
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --color-surface: var(--color-white);
+  --color-surface-subtle: var(--color-cloud-white);
+  --color-surface-muted: #e9eef3;
+  --color-text: var(--color-deep-ink);
+  --color-text-muted: var(--color-professional-slate);
+  --color-border-soft: #d9e2ec;
+  --color-border-strong: #bcccdc;
+  --color-focus: var(--color-brand-gold);
+  --color-gold-soft: #fff8e8;
+  --color-green-soft: #ecfdf5;
+  --color-danger: #b42318;
+  --color-overlay: rgb(16 42 67 / 0.48);
+}

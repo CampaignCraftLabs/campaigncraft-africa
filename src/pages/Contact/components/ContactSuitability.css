@@ -1,0 +1,164 @@
+.contact-suitability {
+  background: var(--color-surface-subtle);
+}
+
+.contact-suitability__grid {
+  display: grid;
+  gap: var(--space-5);
+  margin-top: var(--space-10);
+}
+
+.contact-suitability__panel {
+  padding: var(--space-6);
+  border: var(--border-thin) solid var(--color-border-soft);
+  border-radius: var(--radius-2xl);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-suitability__panel-heading {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+
+.contact-suitability__panel-heading > span,
+.contact-suitability__boundary-heading > span {
+  display: grid;
+  width: var(--contact-suitability-icon-size);
+  aspect-ratio: 1;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: var(--radius-circle);
+  background: var(--color-green-soft);
+  color: var(--color-brand-green-text);
+}
+
+.contact-suitability__panel--preparation .contact-suitability__panel-heading > span {
+  background: var(--color-gold-soft);
+  color: var(--color-brand-gold);
+}
+
+.contact-suitability__panel-heading .eyebrow,
+.contact-suitability__boundary-heading .eyebrow {
+  margin: 0;
+}
+
+.contact-suitability__panel-heading h3,
+.contact-suitability__boundary-heading h3 {
+  margin: var(--space-2) 0 0;
+  color: var(--color-brand-navy);
+  font-size: var(--heading-h4);
+}
+
+.contact-suitability__fit-list,
+.contact-suitability__preparation-list {
+  display: grid;
+  gap: var(--space-4);
+  margin: var(--space-7) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-suitability__fit-list li {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  padding-top: var(--space-4);
+  border-top: var(--border-thin) solid var(--color-border-soft);
+}
+
+.contact-suitability__fit-list svg {
+  flex: 0 0 auto;
+  margin-top: var(--space-1);
+  color: var(--color-brand-green-text);
+}
+
+.contact-suitability__fit-list h4 {
+  margin: 0;
+  color: var(--color-brand-navy);
+  font-size: var(--text-md);
+}
+
+.contact-suitability__fit-list p {
+  margin: var(--space-2) 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.contact-suitability__preparation-list li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-3);
+  align-items: start;
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-subtle);
+}
+
+.contact-suitability__preparation-list span {
+  color: var(--color-brand-gold);
+  font-family: var(--font-heading);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-extrabold);
+  letter-spacing: var(--tracking-wide);
+}
+
+.contact-suitability__preparation-list p {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.contact-suitability__boundary {
+  margin-top: var(--space-7);
+  padding: var(--space-6);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-danger) 25%, var(--color-border-soft));
+  border-radius: var(--radius-2xl);
+  background: color-mix(in srgb, var(--color-danger) 4%, var(--color-white));
+}
+
+.contact-suitability__boundary-heading {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+
+.contact-suitability__boundary-heading > span {
+  background: color-mix(in srgb, var(--color-danger) 10%, var(--color-white));
+  color: var(--color-danger);
+}
+
+.contact-suitability__boundary ul {
+  display: grid;
+  gap: var(--space-3);
+  margin: var(--space-6) 0 0;
+  padding-left: var(--space-6);
+  color: var(--color-text-muted);
+}
+
+.contact-suitability__boundary li::marker {
+  color: var(--color-danger);
+}
+
+.contact-suitability__boundary a {
+  display: inline-block;
+  margin-top: var(--space-6);
+  color: var(--color-brand-navy);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-bold);
+  text-decoration: underline;
+  text-underline-offset: var(--space-1);
+}
+
+@media (min-width: 64rem) {
+  .contact-suitability__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-suitability__panel,
+  .contact-suitability__boundary {
+    padding: var(--space-8);
+  }
+}

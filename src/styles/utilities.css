@@ -1,0 +1,23 @@
+.container {
+  width: min(100% - (var(--container-gutter) * 2), var(--container-max));
+  margin-inline: auto;
+}
+
+.container--narrow {
+  max-width: var(--container-narrow);
+}
+
+.section-block {
+  padding-block: var(--section-space-md);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: var(--border-thin) !important;
+  height: var(--border-thin) !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}

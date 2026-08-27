@@ -1,0 +1,169 @@
+.client-journey {
+  background: var(--color-deep-ink);
+  color: var(--color-white);
+}
+
+.client-journey__layout {
+  display: grid;
+  gap: var(--space-10);
+}
+
+.client-journey__intro {
+  align-self: start;
+}
+
+.client-journey__agreement {
+  margin-top: var(--space-8);
+  padding: var(--space-6);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 14%, transparent);
+  border-radius: var(--radius-xl);
+  background: color-mix(in srgb, var(--color-white) 5%, transparent);
+}
+
+.client-journey__agreement p {
+  margin: 0;
+  color: var(--color-brand-gold);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.client-journey__agreement ul {
+  display: grid;
+  gap: var(--space-3);
+  margin: var(--space-5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.client-journey__agreement li {
+  position: relative;
+  padding-left: var(--space-5);
+  color: color-mix(in srgb, var(--color-white) 72%, transparent);
+  font-size: var(--text-sm);
+}
+
+.client-journey__agreement li::before {
+  position: absolute;
+  top: calc(var(--space-3) - var(--space-1));
+  left: 0;
+  width: var(--space-2);
+  aspect-ratio: 1;
+  border-radius: var(--radius-circle);
+  background: var(--color-brand-green);
+  content: "";
+}
+
+.client-journey__steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.client-journey__step {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-4);
+}
+
+.client-journey__marker {
+  display: grid;
+  grid-template-rows: auto minmax(var(--space-8), 1fr);
+  justify-items: center;
+}
+
+.client-journey__marker span {
+  display: grid;
+  width: var(--control-size-lg);
+  aspect-ratio: 1;
+  place-items: center;
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-brand-gold) 52%, transparent);
+  border-radius: var(--radius-circle);
+  color: var(--color-brand-gold);
+  font-family: var(--font-heading);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-extrabold);
+}
+
+.client-journey__marker i {
+  width: var(--border-thin);
+  height: 100%;
+  background: color-mix(in srgb, var(--color-white) 18%, transparent);
+}
+
+.client-journey__steps li:last-child .client-journey__marker i {
+  display: none;
+}
+
+.client-journey__step article {
+  position: relative;
+  margin-bottom: var(--space-6);
+  padding: var(--space-6);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 14%, transparent);
+  border-radius: var(--radius-xl);
+  background: color-mix(in srgb, var(--color-white) 5%, transparent);
+}
+
+.client-journey__icon {
+  display: grid;
+  width: var(--control-size-lg);
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: var(--radius-circle);
+  background: color-mix(in srgb, var(--color-brand-green) 14%, transparent);
+  color: var(--color-brand-green);
+}
+
+.client-journey__step h3 {
+  margin: var(--space-5) 0 0;
+  color: var(--color-white);
+  font-size: var(--heading-h4);
+}
+
+.client-journey__step article > p {
+  margin: var(--space-3) 0 0;
+  color: color-mix(in srgb, var(--color-white) 68%, transparent);
+  font-size: var(--text-sm);
+  line-height: var(--line-height-relaxed);
+}
+
+.client-journey__client-role {
+  margin-top: var(--space-5);
+  padding-top: var(--space-5);
+  border-top: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 12%, transparent);
+}
+
+.client-journey__client-role strong,
+.client-journey__client-role span {
+  display: block;
+}
+
+.client-journey__client-role strong {
+  color: var(--color-brand-gold);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.client-journey__client-role span {
+  margin-top: var(--space-2);
+  color: color-mix(in srgb, var(--color-white) 72%, transparent);
+  font-size: var(--text-sm);
+}
+
+@media (min-width: 64rem) {
+  .client-journey__layout {
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+    align-items: start;
+  }
+
+  .client-journey__intro {
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-6));
+  }
+}

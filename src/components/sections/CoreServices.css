@@ -1,0 +1,161 @@
+.services-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--color-brand-navy);
+}
+
+.services-section::before,
+.services-section::after {
+  position: absolute;
+  z-index: -1;
+  border-radius: var(--radius-circle);
+  content: "";
+  pointer-events: none;
+}
+
+.services-section::before {
+  top: calc(var(--decor-circle-size) * -0.45);
+  right: calc(var(--decor-circle-size) * -0.2);
+  width: var(--decor-circle-size);
+  height: var(--decor-circle-size);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-brand-gold) 30%, transparent);
+}
+
+.services-section::after {
+  bottom: calc(var(--decor-circle-size) * -0.62);
+  left: calc(var(--decor-circle-size) * -0.3);
+  width: calc(var(--decor-circle-size) * 1.25);
+  height: calc(var(--decor-circle-size) * 1.25);
+  background: color-mix(in srgb, var(--color-brand-green) 8%, transparent);
+}
+
+.services-section__header {
+  display: grid;
+  gap: var(--space-7);
+  align-items: end;
+}
+
+.services-section__header-action {
+  display: flex;
+}
+
+.services-section__button {
+  border-color: color-mix(in srgb, var(--color-white) 32%, transparent);
+  background: transparent;
+  color: var(--color-white);
+}
+
+.services-section__button:hover {
+  border-color: var(--color-brand-gold);
+  background: color-mix(in srgb, var(--color-white) 8%, transparent);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, var(--card-column-min)), 1fr)
+  );
+  gap: var(--space-4);
+  margin: var(--space-10) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.services-grid > li {
+  min-width: 0;
+}
+
+.service-card {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  padding: var(--space-6);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 14%, transparent);
+  border-radius: var(--radius-xl);
+  background: color-mix(in srgb, var(--color-white) 6%, transparent);
+  color: var(--color-white);
+  transition:
+    transform var(--duration-base) var(--ease-emphasized),
+    border-color var(--duration-base) var(--ease-standard),
+    background-color var(--duration-base) var(--ease-standard),
+    box-shadow var(--duration-base) var(--ease-standard);
+}
+
+.service-card:hover {
+  border-color: color-mix(in srgb, var(--color-brand-gold) 70%, transparent);
+  background: color-mix(in srgb, var(--color-white) 10%, transparent);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(calc(var(--space-1) * -1));
+}
+
+.service-card__topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.service-card__number {
+  color: var(--color-brand-gold);
+  font-family: var(--font-heading);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-extrabold);
+  letter-spacing: var(--tracking-wide);
+}
+
+.service-card__icon {
+  display: grid;
+  width: var(--control-size-xl);
+  height: var(--control-size-xl);
+  place-items: center;
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 18%, transparent);
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, var(--color-white) 7%, transparent);
+  color: var(--color-brand-gold);
+}
+
+.service-card h3 {
+  margin: var(--space-6) 0 0;
+  color: var(--color-white);
+  font-size: var(--heading-h4);
+}
+
+.service-card p {
+  margin: var(--space-3) 0 var(--space-7);
+  color: color-mix(in srgb, var(--color-white) 72%, transparent);
+  font-size: var(--text-sm);
+  line-height: var(--line-height-relaxed);
+}
+
+.service-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: auto;
+  color: var(--color-white);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+.service-card__link svg {
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.service-card:hover .service-card__link svg {
+  transform: translate(var(--space-1), calc(var(--space-1) * -1));
+}
+
+@media (min-width: 48rem) {
+  .services-section__header {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .services-section__header-action {
+    justify-content: flex-end;
+  }
+}

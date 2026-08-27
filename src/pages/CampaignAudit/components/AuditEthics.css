@@ -1,0 +1,149 @@
+.audit-ethics {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--color-deep-ink);
+  color: var(--color-white);
+}
+
+.audit-ethics::before {
+  position: absolute;
+  z-index: -1;
+  top: calc(var(--audit-ethics-orb-size) * -0.5);
+  left: calc(var(--audit-ethics-orb-size) * -0.35);
+  width: var(--audit-ethics-orb-size);
+  aspect-ratio: 1;
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-brand-green) 25%, transparent);
+  border-radius: var(--radius-circle);
+  content: "";
+}
+
+.audit-ethics__grid {
+  display: grid;
+  gap: var(--space-9);
+  align-items: start;
+}
+
+.audit-ethics__principle {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  margin-top: var(--space-7);
+  padding-top: var(--space-6);
+  border-top: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 14%, transparent);
+  color: color-mix(in srgb, var(--color-white) 72%, transparent);
+}
+
+.audit-ethics__principle svg {
+  flex: 0 0 auto;
+  margin-top: var(--space-1);
+  color: var(--color-brand-gold);
+}
+
+.audit-ethics__principle p {
+  margin: 0;
+}
+
+.audit-ethics__screen {
+  padding: var(--space-7);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 16%, transparent);
+  border-radius: var(--radius-2xl);
+  background: color-mix(in srgb, var(--color-white) 7%, transparent);
+}
+
+.audit-ethics__screen-heading {
+  display: flex;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+.audit-ethics__screen-heading > svg {
+  flex: 0 0 auto;
+  color: var(--color-brand-green);
+}
+
+.audit-ethics__screen-heading p,
+.audit-ethics__screen-heading h3 {
+  margin: 0;
+}
+
+.audit-ethics__screen-heading p {
+  color: var(--color-brand-gold);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.audit-ethics__screen-heading h3 {
+  margin-top: var(--space-1);
+  color: var(--color-white);
+  font-size: var(--heading-h4);
+}
+
+.audit-ethics__screen ul {
+  display: grid;
+  gap: var(--space-3);
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.audit-ethics__screen li {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  color: color-mix(in srgb, var(--color-white) 72%, transparent);
+  font-size: var(--text-sm);
+}
+
+.audit-ethics__screen li > span {
+  width: var(--space-2);
+  aspect-ratio: 1;
+  flex: 0 0 auto;
+  margin-top: var(--space-2);
+  border-radius: var(--radius-circle);
+  background: var(--color-brand-green);
+}
+
+.audit-ethics__outcomes {
+  margin-top: var(--space-7);
+  padding-top: var(--space-5);
+  border-top: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 14%, transparent);
+}
+
+.audit-ethics__outcomes > p {
+  margin: 0;
+  color: color-mix(in srgb, var(--color-white) 54%, transparent);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.audit-ethics__outcomes > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.audit-ethics__outcomes span {
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-white) 18%, transparent);
+  border-radius: var(--radius-pill);
+  color: var(--color-white);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-semibold);
+}
+
+@media (min-width: 64rem) {
+  .audit-ethics__grid {
+    grid-template-columns: minmax(0, 0.82fr) minmax(24rem, 1.18fr);
+  }
+}

@@ -1,0 +1,95 @@
+.audit-process {
+  background: var(--color-surface);
+}
+
+.audit-process__list {
+  position: relative;
+  display: grid;
+  gap: var(--space-4);
+  margin: var(--space-10) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.audit-process__list::before {
+  position: absolute;
+  top: var(--space-7);
+  bottom: var(--space-7);
+  left: calc(var(--audit-process-marker-size) / 2);
+  width: var(--border-thin);
+  background: var(--color-border-soft);
+  content: "";
+}
+
+.audit-process__item {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--audit-process-marker-size) minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.audit-process__marker {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: var(--audit-process-marker-size);
+  aspect-ratio: 1;
+  place-items: center;
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-brand-gold) 42%, var(--color-border-soft));
+  border-radius: var(--radius-circle);
+  background: var(--color-surface);
+  color: var(--color-brand-gold);
+  font-family: var(--font-heading);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-extrabold);
+}
+
+.audit-process__copy {
+  padding: var(--space-5);
+  border: var(--border-thin) solid var(--color-border-soft);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface-subtle);
+}
+
+.audit-process__copy h3 {
+  margin: 0;
+  color: var(--color-brand-navy);
+  font-size: var(--heading-h4);
+}
+
+.audit-process__copy > p {
+  margin: var(--space-3) 0 0;
+  color: var(--color-text-muted);
+}
+
+.audit-process__output {
+  display: flex;
+  gap: var(--space-2);
+  align-items: flex-start;
+  margin-top: var(--space-4);
+  color: var(--color-brand-green-text);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.audit-process__output svg {
+  flex: 0 0 auto;
+  margin-top: var(--space-1);
+}
+
+@media (min-width: 48rem) {
+  .audit-process__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+
+  .audit-process__list::before {
+    display: none;
+  }
+
+  .audit-process__item {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,105 @@
+.services-approach {
+  background: var(--color-surface);
+}
+
+.services-approach__header {
+  display: grid;
+  gap: var(--space-7);
+  align-items: end;
+}
+
+.services-approach__action {
+  display: flex;
+}
+
+.services-approach__stages {
+  display: grid;
+  gap: var(--space-4);
+  margin: var(--space-10) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.services-approach__stages > li > div {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-4);
+  align-items: start;
+  min-height: 100%;
+  padding: var(--space-5);
+  border: var(--border-thin) solid var(--color-border-soft);
+  border-radius: var(--radius-xl);
+  background: var(--color-cloud-white);
+}
+
+.services-approach__letter {
+  display: grid;
+  width: var(--control-size-xl);
+  height: var(--control-size-xl);
+  place-items: center;
+  border-radius: var(--radius-circle);
+  background: var(--color-brand-navy);
+  color: var(--color-brand-gold);
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-extrabold);
+}
+
+.services-approach__stages h2 {
+  margin: 0;
+  color: var(--color-brand-navy);
+  font-size: var(--text-lg);
+}
+
+.services-approach__stages p {
+  margin: var(--space-2) 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  line-height: var(--line-height-relaxed);
+}
+
+.services-approach__trust {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+  margin-top: var(--space-8);
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  background: var(--color-brand-navy);
+  color: var(--color-white);
+}
+
+.services-approach__trust > svg {
+  color: var(--color-brand-gold);
+}
+
+.services-approach__trust h2 {
+  margin: 0;
+  color: var(--color-white);
+  font-size: var(--heading-h4);
+}
+
+.services-approach__trust p {
+  max-width: var(--content-measure);
+  margin: var(--space-2) 0 0;
+  color: color-mix(in srgb, var(--color-white) 72%, transparent);
+  font-size: var(--text-sm);
+}
+
+@media (min-width: 48rem) {
+  .services-approach__header {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .services-approach__action {
+    justify-content: flex-end;
+  }
+
+  .services-approach__stages {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .services-approach__stages > li > div {
+    grid-template-columns: 1fr;
+  }
+}

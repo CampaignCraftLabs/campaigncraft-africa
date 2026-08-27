@@ -1,0 +1,123 @@
+:root {
+  --container-max: 76rem;
+  --container-narrow: 50rem;
+  --container-gutter: clamp(1rem, 4vw, 2rem);
+  --content-measure: 65ch;
+  --content-measure-lg: 72ch;
+  --section-heading-max: 46rem;
+  --card-column-min: 17rem;
+  --header-height: 5.25rem;
+  --hero-card-max: 29rem;
+  --hero-orb-size: clamp(18rem, 42vw, 38rem);
+  --decor-circle-size: clamp(15rem, 32vw, 28rem);
+
+  --control-size-md: 2.5rem;
+  --control-size-lg: 2.75rem;
+  --control-size-xl: 3.25rem;
+  --progress-height: 0.25rem;
+
+  --border-thin: 0.0625rem;
+  --border-accent: 0.125rem;
+  --blur-header: 1rem;
+
+  --z-header: 100;
+  --z-overlay: 90;
+}
+
+:root {
+  --concept-visual-min-height: 13rem;
+  --concept-ring-size: 10rem;
+  --concept-icon-size: 4.75rem;
+  --final-orb-size-lg: 16rem;
+  --final-orb-size-sm: 12rem;
+  --footer-brand-icon-size: 3.5rem;
+  --footer-brand-copy-max: 28rem;
+  --footer-description-measure: 42ch;
+  --footer-column-min: 18rem;
+  --final-cta-copy-max: 48rem;
+}
+
+:root {
+  --page-hero-copy-max: 48rem;
+  --about-hero-min-height: 43rem;
+  --about-hero-visual-min-height: 27rem;
+  --about-hero-mark-size: clamp(13rem, 30vw, 23rem);
+  --about-brand-icon-size: clamp(6rem, 13vw, 8.5rem);
+}
+:root {
+  --service-card-accent-size: 7rem;
+  --services-cta-actions-max: 22rem;
+}
+
+:root {
+  --craft-hero-orb-size: clamp(20rem, 44vw, 40rem);
+  --craft-hero-letter-size: 3rem;
+  --craft-foundation-orb-size: 12rem;
+  --craft-jump-min-width: 7.5rem;
+  --craft-phase-letter-size: 4rem;
+  --craft-cta-orb-size: 18rem;
+}
+
+:root {
+  --audit-hero-orb-size: clamp(20rem, 44vw, 40rem);
+  --audit-report-icon-size: 3.25rem;
+  --audit-purpose-icon-size: 3rem;
+  --audit-area-ring-size: 8rem;
+  --audit-area-icon-size: 3rem;
+  --audit-process-marker-size: 2.75rem;
+  --audit-deliverables-orb-size: 26rem;
+  --audit-deliverable-icon-size: 3rem;
+  --audit-score-range-size: 4.25rem;
+  --audit-suitability-icon-size: 3.25rem;
+  --audit-ethics-orb-size: 24rem;
+  --audit-success-min-height: 32rem;
+  --audit-textarea-min-height: 7rem;
+  --audit-checkbox-size: 1.125rem;
+  --audit-submit-note-max: 26rem;
+}
+
+:root {
+  --ethics-hero-orb-size: clamp(20rem, 44vw, 40rem);
+  --ethics-standard-icon-size: 3.5rem;
+  --ethics-card-icon-size: 3rem;
+  --ethics-small-icon-size: 2.5rem;
+  --ethics-prohibited-orb-size: 28rem;
+  --ethics-ai-orb-size: 30rem;
+  --ethics-crisis-marker-size: 2.75rem;
+  --ethics-enforcement-orb-size: 28rem;
+  --ethics-enforcement-marker-size: 2.75rem;
+  --ethics-cta-orb-size: 18rem;
+}
+
+:root {
+  --contact-hero-min-height: 42rem;
+  --contact-hero-orb-size: clamp(20rem, 44vw, 40rem);
+  --contact-hero-icon-size: 3.5rem;
+  --contact-signal-icon-size: 2.5rem;
+  --contact-pathway-icon-size: 3rem;
+  --contact-suitability-icon-size: 3rem;
+  --contact-privacy-icon-size: 3rem;
+  --contact-privacy-orb-size: 28rem;
+  --contact-textarea-min-height: 9rem;
+  --contact-checkbox-size: 1.125rem;
+  --contact-success-min-height: 30rem;
+}
+
+:root {
+  --insights-hero-orb-size: clamp(19rem, 42vw, 38rem);
+  --insight-cover-min-height: 15rem;
+  --insight-card-cover-min-height: 12rem;
+  --insight-article-measure: 46rem;
+  --insight-sidebar-width: 18rem;
+  --insight-share-control-size: 2.75rem;
+  --insight-callout-border-size: 0.25rem;
+}
+
+:root {
+  --legal-hero-orb-size: clamp(20rem, 44vw, 40rem);
+  --legal-hero-icon-size: 3.5rem;
+  --legal-sidebar-width: 18rem;
+  --legal-reading-measure: 74ch;
+  --legal-callout-border: 0.25rem;
+  --legal-link-icon-size: 3rem;
+}

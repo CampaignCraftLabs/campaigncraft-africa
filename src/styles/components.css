@@ -1,0 +1,91 @@
+.button {
+  display: inline-flex;
+  min-height: var(--control-size-xl);
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  border: var(--border-thin) solid transparent;
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  text-align: center;
+  transition:
+    transform var(--duration-fast) var(--ease-standard),
+    background-color var(--duration-fast) var(--ease-standard),
+    border-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard),
+    box-shadow var(--duration-fast) var(--ease-standard);
+}
+
+.button:hover {
+  transform: translateY(calc(var(--space-1) * -0.5));
+}
+
+.button--primary {
+  background: var(--color-brand-navy);
+  color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+
+.button--primary:hover {
+  background: color-mix(in srgb, var(--color-brand-navy) 88%, var(--color-black));
+  box-shadow: var(--shadow-md);
+}
+
+.button--secondary {
+  border-color: var(--color-border-strong);
+  background: var(--color-surface);
+  color: var(--color-brand-navy);
+}
+
+.button--secondary:hover {
+  border-color: var(--color-brand-gold);
+  background: var(--color-gold-soft);
+}
+
+.button--full {
+  width: 100%;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--color-brand-green-text);
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-wide);
+  line-height: var(--line-height-tight);
+  text-transform: uppercase;
+}
+
+.page-shell {
+  min-height: calc(100svh - var(--header-height));
+  background: var(--color-surface-subtle);
+}
+
+.page-shell h1 {
+  margin: var(--space-4) 0 0;
+  color: var(--color-brand-navy);
+  font-size: var(--display-lg);
+}
+
+.page-shell__copy {
+  max-width: var(--content-measure);
+  margin: var(--space-5) 0 var(--space-7);
+  color: var(--color-text-muted);
+  font-size: var(--text-lg);
+}
+
+.button--accent {
+  background: var(--color-brand-gold);
+  color: var(--color-brand-navy);
+  box-shadow: var(--shadow-sm);
+}
+
+.button--accent:hover {
+  background: color-mix(in srgb, var(--color-brand-gold) 88%, var(--color-white));
+  box-shadow: var(--shadow-md);
+}

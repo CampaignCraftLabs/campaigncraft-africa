@@ -1,0 +1,104 @@
+.data-standards {
+  background: var(--color-surface-subtle);
+}
+
+.data-standards__intro {
+  display: grid;
+  gap: var(--space-8);
+}
+
+.data-standards__ownership {
+  padding: var(--space-6);
+  border: var(--border-thin) solid
+    color-mix(in srgb, var(--color-brand-green) 30%, var(--color-border-soft));
+  border-radius: var(--radius-xl);
+  background: var(--color-green-soft);
+}
+
+.data-standards__ownership-icon,
+.data-standards__icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: var(--radius-lg);
+}
+
+.data-standards__ownership-icon {
+  width: var(--ethics-card-icon-size);
+  aspect-ratio: 1;
+  margin-bottom: var(--space-5);
+  background: var(--color-brand-green);
+  color: var(--color-white);
+}
+
+.data-standards__ownership h3 {
+  margin: var(--space-3) 0 0;
+  color: var(--color-brand-navy);
+  font-size: var(--heading-h4);
+}
+
+.data-standards__ownership > p:last-child {
+  margin: var(--space-4) 0 0;
+  color: var(--color-text-muted);
+}
+
+.data-standards__grid {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-9);
+}
+
+.data-standards__card {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+  padding: var(--space-5);
+  border: var(--border-thin) solid var(--color-border-soft);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.data-standards__icon {
+  width: var(--ethics-small-icon-size);
+  aspect-ratio: 1;
+  background: var(--color-gold-soft);
+  color: var(--color-brand-gold);
+}
+
+.data-standards__card h3 {
+  margin: 0;
+  color: var(--color-brand-navy);
+  font-size: var(--text-lg);
+}
+
+.data-standards__card p {
+  margin: var(--space-3) 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.data-standards__safety-note {
+  margin-top: var(--space-7);
+  padding: var(--space-5);
+  border-left: var(--space-1) solid var(--color-brand-gold);
+  background: var(--color-gold-soft);
+}
+
+.data-standards__safety-note p {
+  margin: 0;
+  color: var(--color-brand-navy);
+  font-size: var(--text-sm);
+}
+
+@media (min-width: 48rem) {
+  .data-standards__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .data-standards__intro {
+    grid-template-columns: minmax(0, 1.2fr) minmax(20rem, 0.8fr);
+    align-items: end;
+  }
+}

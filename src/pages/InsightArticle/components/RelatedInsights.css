@@ -1,0 +1,46 @@
+.related-insights {
+  background: var(--color-surface-subtle);
+}
+
+.related-insights__header {
+  display: grid;
+  gap: var(--space-5);
+  align-items: end;
+}
+
+.related-insights__header > a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  justify-self: start;
+  color: var(--color-brand-navy);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+.related-insights__header > a:hover {
+  color: var(--color-brand-green-text);
+}
+
+.related-insights__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-column-min)), 1fr));
+  gap: var(--space-6);
+  margin-top: var(--space-9);
+}
+
+@media (min-width: 48rem) {
+  .related-insights__header {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .related-insights__header > a {
+    justify-self: end;
+  }
+}
+
+@media print {
+  .related-insights {
+    display: none;
+  }
+}
